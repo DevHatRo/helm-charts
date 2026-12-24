@@ -40,7 +40,7 @@ Kubernetes: `>=1.21.0-0`
 | config.token | string | `nil` |  |
 | image.pullPolicy | string | `"IfNotPresent"` |  |
 | image.repository | string | `"influxdb"` |  |
-| image.tag | string | `"2.10.1-alpine"` |  |
+| image.tag | string | `"2.10.3-alpine"` |  |
 | serviceAccount.annotations | object | `{}` |  |
 | serviceAccount.create | bool | `true` |  |
 | serviceAccount.name | string | `nil` |  |
